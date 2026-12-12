@@ -16,6 +16,7 @@
 
 # Chicken
 - Baked Chicken
+- [Cheesy Chicken Casserole](<Cheesy Chicken Casserole.md>)
 - [Chicken & Bacon Pasta](<Chicken & Bacon Pasta.md>)
 - [Chicken Alfredo](<Chicken Alfredo.md>)
 - [Chicken Chimichanga](<Chicken Chimichanga.md>)
@@ -32,4 +33,3 @@
 - [Bow Ties & Sausage Pasta](<Bow Ties & Sausage Pasta.md>)
 - [Smoked Sausage Pasta](<Smoked Sausage Pasta.md>)
 - Smothered Fresh Sausage
-
